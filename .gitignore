@@ -42,3 +42,15 @@ Thumbs.db
 *.zip
 *.tmp
 
+# REPLIT config
+.replit
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Database dumps
+*.sql
+
+# Shell scripts (nếu không cần chia sẻ)
+*.sh
+*.bat
